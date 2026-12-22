@@ -4,7 +4,7 @@
 
 ## 1. Executive summary
 
-- Folder `/home/bleaknarratives/ConstraintOps` contains **53 files** (14 code, 34 docs), roughly **1,864 lines** of code.
+- Folder `~/ConstraintOps` contains **53 files** (14 code, 34 docs), roughly **1,864 lines** of code.
 - Python compile gate: **14/14 files compile clean**; 0 broken (list in findings).
 - 5 candidate entrypoints detected (__main__ guards).
 
@@ -49,7 +49,7 @@
 Re-run this exact analysis yourself:
 
 ```bash
-python sprawl_report.py --client "BleakNarratives (self)" --root /home/bleaknarratives/ConstraintOps
+python sprawl_report.py --client "BleakNarratives (self)" --root ~/ConstraintOps
 
 # verify a specific python file compiles:
 #   python -m py_compile <file>

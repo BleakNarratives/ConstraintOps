@@ -8,7 +8,7 @@ CONSTRAINTOPS RUNBOOK — operational quick reference
   work. Instrument: TrustLeash (~/TrustLeash). Practice: this folder.
 
 [2026-09-11] THE ONE COMMAND
-  /home/bleaknarratives/venv/bin/python ~/ConstraintOps/flywheel.py
+  ~/venv/bin/python ~/ConstraintOps/flywheel.py
     Stage 1  pytest (verify instrument)      ~1s
     Stage 2  machine sweep -> leaderboard    ~4s
     Stage 3  refresh self-triage report      <1s

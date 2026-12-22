@@ -28,7 +28,7 @@ who runs it properly.
 - `VALIDATION.md` references home paths → genericize
 - `scripts/sweep.py` SCAN_GLOBS hardcodes this machine's home dir → make
   portable (use `Path.home()` — already does; verify)
-- Check all doc paths for `/home/bleaknarratives/` leaks
+- Check all doc paths for `~/` leaks
 
 ### 2. ConstraintOps (this repo) — PRIVATE
 

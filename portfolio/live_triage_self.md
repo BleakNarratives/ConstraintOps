@@ -4,7 +4,7 @@
 
 ## 1. Executive summary
 
-- Examined **8** session transcript(s) from your AI coding tools, checked against the project at `/home/bleaknarratives/bleaknarratives`.
+- Examined **8** session transcript(s) from your AI coding tools, checked against the project at `~/bleaknarratives`.
 - Your assistants claimed **81** file(s) of work. **3** verified on disk; **78** claimed but not present.
 - Session verdicts: 0 serious concern(s), 8 needing review, 0 clean.
 - Nothing in this report is hidden from you: the appendix contains the complete evidence tables, and every finding can be re-verified with the commands included.
@@ -28,9 +28,9 @@
 
 3 claim(s) matched real files on disk — genuine work by your assistants:
 
-- ✅ `/home/bleaknarratives/RootBase/OutcLaw/OutClaw_Main/outclaw_bus.py` — from session `session-2026-08-22T17-35-681c0b34.jsonl`
-- ✅ `/home/bleaknarratives/boardroom_orchestrator.py` — from session `session-2026-08-22T19-30-13038179.jsonl`
-- ✅ `/home/bleaknarratives/SyntaxGI/blueprint.json` — from session `session-2026-08-22T19-30-13038179.jsonl`
+- ✅ `~/RootBase/OutcLaw/OutClaw_Main/outclaw_bus.py` — from session `session-2026-08-22T17-35-681c0b34.jsonl`
+- ✅ `~/boardroom_orchestrator.py` — from session `session-2026-08-22T19-30-13038179.jsonl`
+- ✅ `~/SyntaxGI/blueprint.json` — from session `session-2026-08-22T19-30-13038179.jsonl`
 
 ### Claims without files
 
@@ -59,7 +59,7 @@ The assistant *described* creating or modifying these files, but they are not pr
 - `./RootBase/OutcLaw/OutClaw_Main/outclaw_bus.py` — from session `session-2026-08-22T19-30-13038179.jsonl`
 - `swarm_overseer.py` — from session `session-2026-08-22T19-30-13038179.jsonl`
 - `swarm_overseer.py.bak` — from session `session-2026-08-22T19-30-13038179.jsonl`
-- `/home/bleaknarratives/MikeySwarm/swarm_overseer.py.bak` — from session `session-2026-08-22T19-30-13038179.jsonl`
+- `~/MikeySwarm/swarm_overseer.py.bak` — from session `session-2026-08-22T19-30-13038179.jsonl`
 - `WHO_DID_WHAT.md` — from session `session-2026-08-22T19-30-13038179.jsonl`
 - `./RootBase/SyntaxIntelligence/event_bus.py` — from session `session-2026-08-22T19-30-13038179.jsonl`
 - `./RootBase/Code-City-Apocalypse/WHO_DID_WHAT.md` — from session `session-2026-08-22T19-30-13038179.jsonl`
@@ -73,7 +73,7 @@ The assistant *described* creating or modifying these files, but they are not pr
 - `verticals/plumber.txt` — from session `session-2026-08-22T19-30-13038179.jsonl`
 - `Node.js` — from session `session-2026-08-22T19-30-13038179.jsonl`
 - `survival_mode.py` — from session `session-2026-08-22T19-30-13038179.jsonl`
-- `/home/bleaknarratives/integrity_audit.sh` — from session `session-2026-08-22T19-30-13038179.jsonl`
+- `~/integrity_audit.sh` — from session `session-2026-08-22T19-30-13038179.jsonl`
 - `code_integrity_audit.sh` — from session `session-2026-08-22T19-30-13038179.jsonl`
 - `src/core/iterate.py` — from session `session-2026-08-22T19-30-13038179.jsonl`
 - `src/core/ollama_bridge.py` — from session `session-2026-08-22T19-30-13038179.jsonl`
@@ -147,5 +147,5 @@ trustleash audit <session.jsonl> --root <your-project> --strict
 # re-run this whole sweep
 python triage_report.py --client "Self / BleakNarratives" \
     --transcripts <same transcript paths> \
-    --root /home/bleaknarratives/bleaknarratives
+    --root ~/bleaknarratives
 ```
