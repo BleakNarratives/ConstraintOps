@@ -65,19 +65,17 @@ board. The product exists because that's the entire decision tree.
   than hiding them:
 
   ```bash
-  /home/bleaknarratives/venv/bin/python ~/ConstraintOps/flywheel.py
+  python3 flywheel.py
   ```
 
-- **It's built to need you less.** See `MRD.txt`: the shrinking list of what
-  only a human can do. Everything else is automated, delegated, or documented
-  in `runbook.txt`.
+- **It's built to need you less.** Human-only items live in the private audit notes. Everything else is automated, delegated, or documented in `runbook.txt`.
 
 ## Start here
 
 | If you are… | Read |
 |---|---|
 | A future agent picking up this project | `QRD.md` — then `ROADMAP.md`, tick a box |
-| The operator (meatsuit) | `MRD.txt` — human-only items only |
+| The operator | private audit notes in `BleakNarratives/bleak-audit` |
 | A prospective client | `site/index.html` and `portfolio/SAMPLE_AI_DAMAGE_TRIAGE.md` |
 | A skeptic | `../TrustLeash/VALIDATION.md` — then re-run the commands yourself |
 

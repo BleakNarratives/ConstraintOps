@@ -13,7 +13,7 @@ transcripts and catches claims of work that never happened.
 
 ## The one command
 ```bash
-/home/bleaknarratives/venv/bin/python ~/ConstraintOps/flywheel.py
+python3 ~/ConstraintOps/flywheel.py
 ```
 Runs tests → sweep → self-triage → state snapshot. Failures quarantine to
 `state/failures.json` with a retry command. If you fixed something, run it.

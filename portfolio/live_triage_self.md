@@ -110,7 +110,7 @@ The assistant *described* creating or modifying these files, but they are not pr
 - `GEMINI.md` — from session `session-2026-08-23T22-04-a6803ab4.jsonl`
 - `CLAUDE.md` — from session `session-2026-08-23T22-04-a6803ab4.jsonl`
 - `WHO_DID_WHAT.md` — from session `session-2026-08-23T22-04-a6803ab4.jsonl`
-- `MRD.txt` — from session `session-2026-08-23T22-04-a6803ab4.jsonl`
+- the private audit notes — from session `session-2026-08-23T22-04-a6803ab4.jsonl`
 - `MIKEY_BENCH.md` — from session `session-2026-08-23T22-04-a6803ab4.jsonl`
 - `MOLT.md` — from session `session-2026-08-25T01-29-ed799600.jsonl`
 - `battlestation_arch.md` — from session `session-2026-08-25T01-29-ed799600.jsonl`

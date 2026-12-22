@@ -90,7 +90,7 @@ agent-verification stack instead of building yet another local AI assistant.
 - `flywheel.py` — self-healing 4-stage chain: pytest → sweep → self-triage →
   state snapshot. Failures quarantined to `state/failures.json` with retry hint;
   chain continues degraded. Verified all stages green (5.2s).
-- `WHO_DID_WHAT.md`, `runbook.txt`, `QRD.md`, `MRD.txt`, `ROADMAP.md` — this set
+- `WHO_DID_WHAT.md`, `runbook.txt`, `QRD.md`, the private audit notes, `ROADMAP.md` — this set
 
 ### Known limitations (honest ledger)
 
